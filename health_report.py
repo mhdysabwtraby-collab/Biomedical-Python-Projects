@@ -1,0 +1,20 @@
+name = input("what is your name?")
+age = int(input("how old are you?"))
+height = float(input("Enter your height:"))
+weight = float(input("Enter your weight:"))
+heart_rate = int(input("Enter the heart rate in beats per minute:"))
+body_temperature = float(input("Enter your body temperature:"))
+
+bmi = weight/height**2
+ideal_weight = 22 * (height**2)
+
+print("------------ Health Report ------------")
+print("name:", name)
+print("age:", age, "year")
+print(f"height: {height:.2f}", "meter")
+print(f"weight: {weight:.2f}", "kilogram")
+print(f"ideal weight: {ideal_weight:.2f}", "kilogram")
+print(f"Bmi: {bmi:.2f}")
+print("heart rate:", heart_rate, "beats per minute")
+print(f"body temperature: {body_temperature:.2f}", "degree celsius")
+print("-----------------------------------")
